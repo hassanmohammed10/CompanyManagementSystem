@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# User secrets and environment files
+secrets.json
+.env
+*.local.json
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
